@@ -18,3 +18,6 @@ Copy `.mcp.json` into your MCP client config to expose all four deterministic fe
 ## Quickstart (Python)
 
 Export `APIFY_TOKEN` and run `python quickstart.py` to pull sample deduplicated records across the suite.
+
+## Try Online via Glama
+Inspect tools and test the hosted endpoint directly on [Glama MCP Directory](PASTE_YOUR_GLAMA_URL_HERE).
