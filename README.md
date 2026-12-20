@@ -23,4 +23,4 @@ Export `APIFY_TOKEN` and run `python quickstart.py` to pull sample deduplicated 
 Inspect tools and test the hosted endpoint directly on [Glama MCP Directory](PASTE_YOUR_GLAMA_URL_HERE).
 
 ## Try Online via Glama
-Inspect tools and test the hosted endpoint directly on [Glama MCP Directory](https://glama.ai/mcp/connectors/com.apify.mcp/epsilon-knot-federal-and-regulatory-intelligence#claim-connector).
+Inspect tools and test the hosted endpoint directly on [Glama MCP Directory](https://glama.ai/mcp/connectors/com.apify.mcp/epsilon-knot-federal-and-regulatory-intelligence).
