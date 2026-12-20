@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.apextortoise-sys/epsilon-knot-gov-intel",
+  "description": "Deterministic, deduplicated MCP feeds for SAM.gov solicitations, Grants.gov opportunities, Federal Register rulemaking diffs, and SEC EDGAR filings via Apify.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/apextortoise-sys/epsilon-knot-gov-intel",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=fetch-actor-details,epsilon_knot/sam-gov-deduped-changelog,epsilon_knot/grants-gov-deduped-changelog,epsilon_knot/federal-register-rule-diffs,epsilon_knot/sec-edgar-event-changelog"
+    }
+  ]
+}
