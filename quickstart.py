@@ -15,7 +15,7 @@ def main() -> None:
     ]
     for label, actor_id, run_input in runs:
         run = client.actor(actor_id).call(run_input=run_input)
-        items = client.dataset(run["defaultDatasetId"]).list_items(limit=3).items
+        items = client.dataset(run.default_dataset_id).list_items(limit=3).items
         print(f"[{label}] returned {len(items)} items")
 
 
